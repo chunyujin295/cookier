@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie Copier",
+  "version": "1.0",
+  "description": "一键拷贝当前页面 cookies",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Copy Cookies"
+  }
+}
